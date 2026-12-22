@@ -72,6 +72,6 @@ jobs:
       id-token: write # Required to mint an OIDC token for the dispatcher
     uses: entur/gha-workflow-dispatch/.github/workflows/dispatch.yml@f9c34ffe71ac333ff70409e7be41bf7fe94fdaa6 # v1.0.0
     with:
-      workflow_type: push # Task 4: deliberately not in the allowlist, to make the dispatch fail
+      workflow_type: deploy # Must match the allowlist key and the repository_dispatch type in the internal repo
       target_repository: entur/prtlapp1-internal # The internal repo that receives the dispatch
 
