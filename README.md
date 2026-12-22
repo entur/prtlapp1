@@ -29,6 +29,7 @@ The service listens on port 8080 (override with `PORT`).
 | Request | Description |
 |---|---|
 | `GET /health` | Health check, returns `{"status":"UP"}` |
+| `GET /hello-world` | Returns `{"message":"Hello, world!"}` |
 | `GET /` | Lists the file names in the bucket |
 | `PUT /<name>` | Uploads the request body as `<name>` |
 | `GET /<name>` | Downloads `<name>` |
